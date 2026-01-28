@@ -10,3 +10,10 @@ npm-debug.log*
 *.temp
 .coze/
 .cozeproj/
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.gif
+assets/*.webp
+*.md
+!README.md

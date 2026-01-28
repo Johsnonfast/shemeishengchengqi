@@ -1,0 +1,14 @@
+{
+  "$schema": "https://railway.app/schema.json",
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "node server.js",
+    "restartPolicy": {
+      "type": "always"
+    },
+    "healthcheckPath": "/api/health",
+    "healthcheckTimeout": 30
+  }
+}
